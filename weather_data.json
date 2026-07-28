@@ -1,0 +1,12 @@
+{
+  "hyderabad": {"temp_c": 34, "condition": "Sunny", "humidity": 45},
+  "delhi": {"temp_c": 39, "condition": "Sunny", "humidity": 30},
+  "mumbai": {"temp_c": 30, "condition": "Rainy", "humidity": 85},
+  "bangalore": {"temp_c": 24, "condition": "Cloudy", "humidity": 60},
+  "chennai": {"temp_c": 36, "condition": "Humid", "humidity": 80},
+  "kolkata": {"temp_c": 33, "condition": "Rainy", "humidity": 88},
+  "pune": {"temp_c": 27, "condition": "Cloudy", "humidity": 55},
+  "jaipur": {"temp_c": 41, "condition": "Sunny", "humidity": 20},
+  "shimla": {"temp_c": 12, "condition": "Snowy", "humidity": 70},
+  "goa": {"temp_c": 31, "condition": "Rainy", "humidity": 90}
+}
